@@ -1,0 +1,7 @@
+2026-12-11 17:11:19 | WARNING |CPU: 100% MEM: 26% DISK: 44% | up 2 hours, 1 minute |ALERTS
+2026-12-11 17:16:45 | OK |CPU: 2% MEM: 26% DISK: 44% | up 2 hours, 6 minutes |ALERTS
+2026-12-11 17:22:18 | WARNING |CPU: 2% MEM: 26% DISK: 44% | up 2 hours, 12 minutes |ALERTS
+2026-12-11 17:23:02 | OK |CPU: 2% MEM: 26% DISK: 44% | up 2 hours, 12 minutes |ALERTS
+2026-12-11 17:50:01 | OK |CPU: 0% MEM: 27% DISK: 44% | up 2 hours, 39 minutes |ALERTS
+2026-12-11 17:55:02 | OK |CPU: 1% MEM: 27% DISK: 44% | up 2 hours, 44 minutes |ALERTS
+2026-12-11 18:00:02 | OK |CPU: 1% MEM: 26% DISK: 44% | up 2 hours, 49 minutes |ALERTS
