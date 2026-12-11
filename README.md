@@ -15,7 +15,7 @@ Scheduled with cron to run every 5 minutes.
 - Linux (tested on Ubuntu), Bash, cron
 
 ## Usage
-git clone https://github.com/YOUR_USERNAME/system-health-monitor.git
+git clone https://github.com/babitha9704/system-health-monitor.git
 cd system-health-monitor
 chmod +x health_monitor.sh
 ./health_monitor.sh
